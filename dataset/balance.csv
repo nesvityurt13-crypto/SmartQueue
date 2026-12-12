@@ -1,0 +1,7 @@
+queue,count,share
+network,600,0.25
+billing,480,0.2
+account,360,0.15
+installation,360,0.15
+it_support,300,0.125
+other,300,0.125

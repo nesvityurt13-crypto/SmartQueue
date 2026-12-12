@@ -1,0 +1,24 @@
+Accuracy: 0.9815
+Macro-F1: 0.9821
+
+              precision    recall  f1-score   support
+
+     account     1.0000    0.8889    0.9412        54
+     billing     0.9368    1.0000    0.9674        89
+installation     1.0000    1.0000    1.0000        72
+  it_support     1.0000    0.9825    0.9912        57
+     network     0.9859    1.0000    0.9929        70
+       other     1.0000    1.0000    1.0000        36
+
+    accuracy                         0.9815       378
+   macro avg     0.9871    0.9786    0.9821       378
+weighted avg     0.9825    0.9815    0.9813       378
+
+
+Confusion Matrix:
+[[48  6  0  0  0  0]
+ [ 0 89  0  0  0  0]
+ [ 0  0 72  0  0  0]
+ [ 0  0  0 56  1  0]
+ [ 0  0  0  0 70  0]
+ [ 0  0  0  0  0 36]]
